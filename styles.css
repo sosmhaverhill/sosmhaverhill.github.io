@@ -439,4 +439,4 @@ body:has(dialog[open]) { overflow: hidden; }
 /* New hero photo + neon logo emblem */
 .hero-image { object-position: center 60%; }
 .hero::after { background: linear-gradient(90deg, #000000e6 0%, #000000c4 32%, #00000073 62%, #00000033 100%), linear-gradient(0deg, #000000d9 0%, transparent 60%); }
-.site-header .wordmark img, .footer .wordmark img { width: 46px; height: 46px; border-radius: 50%; }
+/* original emblem restored */

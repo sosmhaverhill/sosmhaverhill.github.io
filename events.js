@@ -39,21 +39,6 @@ export const specialEvents = [
     description: 'Join the ministry in Lafayette Square for sidewalk outreach and prayer for our Haverhill neighbors.',
     image: './assets/outreach.webp',
   },
-  {
-    id: 'feast-of-dedication',
-    title: 'Feast of Dedication: Dinner Under the Lights',
-    shortTitle: 'Feast of Dedication',
-    category: 'celebration',
-    date: '2026-12-12',
-    time: '17:00',
-    location: churchAddress,
-    shortLocation: 'SOSM, Haverhill',
-    description: 'Join SOSM for dinner under the lights as we celebrate the Feast of Dedication. We\u2019re collecting contributions now to help fund the dinner.',
-    replaces: 'shabbat',
-    image: './assets/feast-of-dedication.webp',
-    imageAlt: 'Flyer for Feast of Dedication: Dinner Under the Lights at SOSM on December 12 at 5 PM.',
-    flyer: true,
-  },
 ];
 
 export const categories = {

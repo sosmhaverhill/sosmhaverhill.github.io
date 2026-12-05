@@ -266,13 +266,6 @@
           <a class="button button-glass" href="https://www.instagram.com/sosministry_24/" target="_blank" rel="noopener">Follow on Instagram</a>
         </div>
       </div>
-      <div class="wrap song-feature">
-        <p class="eyebrow">Worship with us</p>
-        <h3>I Know A Name <span>Elevation Worship</span></h3>
-        <div class="song-embed">
-          <iframe src="https://www.youtube-nocookie.com/embed/4NdF5gRoL6k" title="I Know A Name by Elevation Worship" loading="lazy" allow="encrypted-media; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-      </div>
     </section>
 
     <section class="section visit" id="visit" aria-labelledby="visit-title">
@@ -343,5 +336,18 @@
       <div id="event-detail"></div>
     </article>
   </dialog>
+  <div class="music-bar" id="music-bar" aria-label="Now playing">
+    <button class="music-toggle" id="music-toggle" type="button" aria-label="Play song">
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+    </button>
+    <div class="music-info">
+      <span class="music-label">Now playing</span>
+      <span class="music-title">I Know A Name <em>Elevation Worship</em></span>
+    </div>
+    <span class="music-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+    <div id="music-player" class="music-player-hidden"></div>
+  </div>
+  <script src="./music.js?v=1"></script>
 </body>
 </html>

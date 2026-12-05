@@ -22,19 +22,22 @@
   function setPlaying(on) { bar.classList.toggle('playing', on); btn.setAttribute('aria-label', on ? 'Pause song' : 'Play song'); }
 
   audio.volume = 0.7;
-  audio.addEventListener('play', function () { setPlaying(true); });
+  audio.addEventListener('play', function () { setPlaying(true); cleanup(); });
   audio.addEventListener('pause', function () { setPlaying(false); });
   audio.addEventListener('ended', function () { load(i + 1); play(); });
   load(0);
 
   // Try right away (works only where the browser allows it), then start on the first tap, key or scroll.
   play();
-  var evts = ['pointerdown', 'touchstart', 'keydown', 'scroll', 'wheel'];
+  // Browsers only allow sound after a real tap, click or key press (scrolling doesn't count),
+  // so keep listening until playback actually starts.
+  var evts = ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown'];
   function cleanup() { evts.forEach(function (n) { window.removeEventListener(n, firstTouch, true); }); }
   function firstTouch(e) {
     if (e && e.target && bar.contains(e.target)) return cleanup();
-    if (!userPaused && audio.paused) play();
-    cleanup();
+    if (userPaused || !audio.paused) return cleanup();
+    var p = audio.play();
+    if (p && p.then) p.then(cleanup).catch(function () {}); else cleanup();
   }
   evts.forEach(function (n) { window.addEventListener(n, firstTouch, { capture: true, passive: true }); });
 

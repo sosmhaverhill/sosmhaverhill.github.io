@@ -8,7 +8,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Sword of the Spirit Ministry | Haverhill, MA</title>
   <link rel="icon" type="image/png" href="./assets/emblem.png">
-  <link rel="stylesheet" href="./styles.css?v=11">
+  <link rel="stylesheet" href="./styles.css?v=21">
   <script type="module" src="./main.js?v=10"></script>
 </head>
 <body id="top">
@@ -24,6 +24,7 @@
         <a href="#about">About</a>
         <a href="#gatherings">Gatherings</a>
         <a href="#events">Events</a>
+        <a href="#outreach">Outreach</a>
         <a href="#holy-days">Holy Days</a>
         <a href="#teachings">Teachings</a>
         <a class="button button-primary header-visit" href="#visit">Plan a Visit</a>
@@ -125,6 +126,44 @@
         </div>
         <div id="event-calendar" hidden></div>
         <noscript><p>Our upcoming events are listed above. Enable JavaScript to use the calendar and event filters.</p></noscript>
+      </div>
+    </section>
+
+
+    <section class="section outreach-gallery" id="outreach" aria-labelledby="outreach-title">
+      <div class="wrap">
+        <p class="eyebrow">In the community</p>
+        <h2 id="outreach-title">Lafayette Square Outreach</h2>
+        <p class="section-copy">Our church family took to Lafayette Square in Haverhill to share the love of Jesus.</p>
+        <div class="slideshow" data-slideshow>
+          <div class="slideshow-frame" role="region" aria-roledescription="carousel" aria-label="Lafayette Square Outreach photos" tabindex="0">
+            <div class="slideshow-viewport">
+              <figure class="slideshow-slide is-active" aria-hidden="false">
+                <img src="./assets/outreach/outreach-01.webp" width="1280" height="960" alt="The Sword of the Spirit Ministry church family gathered on the sidewalk at 78 Lafayette Square in Haverhill, holding signs that read Honk 4 Jesus, God Did, The Kingdom is Now, God Is Love, Smile Jesus Loves You, One Way Jesus, Jesus can, Jesus will, and Jesus Heals, along with a Faith Over Fear banner and Jesus Is King flags." fetchpriority="high">
+              </figure>
+              <figure class="slideshow-slide" aria-hidden="true">
+                <img src="./assets/outreach/outreach-02.webp" width="960" height="1280" alt="A little girl smiles while being carried on a sunny sidewalk in Haverhill, holding a stuffed animal and a handwritten sign that reads God Is Love." loading="lazy" decoding="async">
+              </figure>
+              <figure class="slideshow-slide" aria-hidden="true">
+                <img src="./assets/outreach/outreach-03.webp" width="960" height="1280" alt="A man walks across a Lafayette Street crosswalk in Haverhill holding a handwritten God Is Love sign, with the Lafayette street sign visible on the traffic pole." loading="lazy" decoding="async">
+              </figure>
+              <figure class="slideshow-slide" aria-hidden="true">
+                <img src="./assets/outreach/outreach-04.webp" width="960" height="1280" alt="A young woman runs across a Haverhill crosswalk carrying a black flag that reads Jesus Is King." loading="lazy" decoding="async">
+              </figure>
+              <figure class="slideshow-slide" aria-hidden="true">
+                <img src="./assets/outreach/outreach-05.webp" width="960" height="1280" alt="Church members stand at a Haverhill street corner by the Lafayette equestrian statue, holding signs, a Jesus flag, and a Faith Over Fear banner." loading="lazy" decoding="async">
+              </figure>
+            </div>
+            <button class="slideshow-prev" type="button" aria-label="Previous photo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 5.5 8.5 12l7 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button class="slideshow-next" type="button" aria-label="Next photo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 5.5 15.5 12l-7 6.5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="slideshow-dots"></div>
+            <p class="sr-only slideshow-status" aria-live="polite" aria-atomic="true">Photo 1 of 5</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -308,6 +347,7 @@
     <button class="music-next" id="music-next" type="button" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5l9 7-9 7zM16 5h2v14h-2z"/></svg></button>
     <audio id="music-audio" preload="auto"></audio>
   </div>
+  <script src="./slideshow.js?v=1"></script>
   <script src="./music.js?v=2"></script>
 </body>
 </html>

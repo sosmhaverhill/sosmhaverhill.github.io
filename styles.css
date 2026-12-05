@@ -486,7 +486,7 @@ body { padding-bottom: 76px; }
   position: relative;
   aspect-ratio: 4 / 3;
   width: 100%;
-  max-height: calc(100svh - 42rem);
+  max-height: 80vh;
   margin-inline: auto;
   background: #000000;
   border: 1px solid #222222;
@@ -539,9 +539,10 @@ body { padding-bottom: 76px; }
 .slideshow-dot[aria-current="true"] { background: #4d8fff; opacity: 1; }
 @media (max-width: 760px) {
   .slideshow-frame {
-    aspect-ratio: 3 / 4;
+    aspect-ratio: 4 / 5;
     width: 100%;
-    max-height: calc(100svh - 40rem);
+    max-height: 72svh;
+    min-height: 320px;
   }
   .slideshow-prev, .slideshow-next { width: 40px; height: 40px; }
   .slideshow-prev { left: 8px; }

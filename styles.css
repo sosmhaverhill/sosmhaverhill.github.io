@@ -160,6 +160,7 @@ h2 { font-size: clamp(2.7rem, 5.25vw, 4.75rem); }
 }
 .event-image-wrap { background: #111111; position: relative; }
 .event-card img { width: 100%; aspect-ratio: 1.9; object-fit: cover; }
+.event-card img.event-photo--flyer { aspect-ratio: 16 / 9; object-fit: contain; background: #111111; }
 .event-date {
   display: grid; position: absolute; top: 13px; left: 13px; z-index: 1; justify-items: center;
   min-width: 56px; padding: 6px 7px 4px; border: 1px solid #1558d6; border-radius: 5px;
@@ -317,7 +318,7 @@ details p { color: var(--muted); margin-bottom: 14px; }
 }
 .dialog-close:hover { background: #e8f0ff; }
 .dialog-photo { width: 100%; max-height: 210px; object-fit: cover; }
-.dialog-photo--flyer { max-height: none; }
+.dialog-photo--flyer { max-height: none; object-fit: contain; background: #111111; }
 .dialog-body { padding: 25px clamp(20px, 5vw, 37px) 29px; }
 .dialog-body > .event-category { padding-inline-end: 35px; }
 .dialog-body h2 { font-size: clamp(2.45rem, 6vw, 3.65rem); margin-bottom: 13px; }

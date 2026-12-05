@@ -1,7 +1,7 @@
 import {
   addDays, asDate, calendarFile, categories, churchToday, dateKey, eventsOn, firstOfMonth,
   formatDate, formatTime, instagram, resolveEvent, specialEvents, upcomingWeekly,
-} from './events.js?v=2';
+} from './events.js?v=3';
 
 const find = selector => document.querySelector(selector);
 const filterPanel = find('#event-filters');
@@ -50,8 +50,8 @@ function eventCard(event) {
   const date = asDate(event.date);
   return `
     <article class="event-card">
-      <div class="event-image-wrap">
-        <img src="${escapeHtml(event.image)}" alt="" width="900" height="520" loading="lazy">
+      <div class="event-image-wrap${event.flyer ? ' event-image-wrap--flyer' : ''}">
+        <img${event.flyer ? ' class="event-photo--flyer"' : ''} src="${escapeHtml(event.image)}" alt="${escapeHtml(event.imageAlt ?? '')}" width="${event.flyer ? 1600 : 900}" height="${event.flyer ? 900 : 520}" loading="lazy">
         <time class="event-date" datetime="${event.date}" aria-hidden="true">
           <span>${formatDate(date, { month: 'short' }).toUpperCase()}</span><strong>${date.getUTCDate()}</strong>
         </time>
@@ -207,7 +207,7 @@ function openEvent(event, trigger = null) {
   lastTrigger = trigger;
   const photoClass = event.flyer ? 'dialog-photo dialog-photo--flyer' : 'dialog-photo';
   const photo = event.image
-    ? `<img class="${photoClass}" src="${escapeHtml(event.image)}" alt="" width="900" height="520">`
+    ? `<img class="${photoClass}" src="${escapeHtml(event.image)}" alt="${escapeHtml(event.imageAlt ?? '')}" width="${event.flyer ? 1600 : 900}" height="${event.flyer ? 900 : 520}">`
     : '';
   const price = event.price ? `<dt>Cost</dt><dd>${escapeHtml(event.price)}</dd>` : '';
   const note = event.note ? `<p>${escapeHtml(event.note)}</p>` : '';

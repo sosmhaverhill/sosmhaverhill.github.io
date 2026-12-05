@@ -8,7 +8,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Sword of the Spirit Ministry | Haverhill, MA</title>
   <link rel="icon" type="image/png" href="./assets/emblem.png">
-  <link rel="stylesheet" href="./styles.css?v=22">
+  <link rel="stylesheet" href="./styles.css?v=24">
   <script type="module" src="./main.js?v=10"></script>
 </head>
 <body id="top">
@@ -27,6 +27,7 @@
         <a href="#outreach">Outreach</a>
         <a href="#holy-days">Holy Days</a>
         <a href="#teachings">Teachings</a>
+        <a href="#prayer">Prayer</a>
         <a class="button button-primary header-visit" href="#visit">Plan a Visit</a>
       </nav>
     </div>
@@ -309,6 +310,60 @@
         </div>
       </div>
     </section>
+
+    <section class="section prayer" id="prayer" aria-labelledby="prayer-title">
+      <div class="wrap prayer-inner">
+        <div class="prayer-intro">
+          <p class="eyebrow">We're here for you</p>
+          <h2 id="prayer-title">Prayer Requests &amp; Connect</h2>
+          <p class="section-copy">Need prayer, or want to know more about Sword of the Spirit Ministry? Send us a note and someone from the church will reach out.</p>
+        </div>
+        <form class="prayer-form" id="prayer-form" novalidate>
+          <div class="prayer-honey" aria-hidden="true">
+            <label for="prayer-honey">Leave this field blank</label>
+            <input id="prayer-honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="prayer-field">
+            <label for="prayer-name">Name <span class="prayer-req">(required)</span></label>
+            <input id="prayer-name" name="Name" type="text" autocomplete="name" maxlength="120" required>
+          </div>
+          <div class="prayer-contact">
+            <div class="prayer-field">
+              <label for="prayer-phone">Phone <span class="prayer-opt">(or email)</span></label>
+              <input id="prayer-phone" name="Phone" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="prayer-contact-hint">
+            </div>
+            <div class="prayer-field">
+              <label for="prayer-email">Email <span class="prayer-opt">(or phone)</span></label>
+              <input id="prayer-email" name="Email" type="email" autocomplete="email" inputmode="email" aria-describedby="prayer-contact-hint">
+            </div>
+          </div>
+          <p class="prayer-hint" id="prayer-contact-hint">Please leave a phone number or an email so we can reach you.</p>
+          <fieldset class="prayer-choice">
+            <legend>I'd like</legend>
+            <div class="prayer-choice-row">
+              <label>
+                <input type="radio" name="I'd like" value="Prayer" checked>
+                Prayer
+              </label>
+              <label>
+                <input type="radio" name="I'd like" value="More information">
+                More information
+              </label>
+            </div>
+          </fieldset>
+          <div class="prayer-field">
+            <label for="prayer-message">Message / prayer request <span class="prayer-req" id="prayer-message-req">(required)</span></label>
+            <textarea id="prayer-message" name="Message" rows="5" maxlength="4000" required></textarea>
+          </div>
+          <label class="prayer-check" id="prayer-private-wrap">
+            <input id="prayer-private" type="checkbox" name="Please keep my prayer request private" value="Yes">
+            Please keep my prayer request private
+          </label>
+          <p class="prayer-status" id="prayer-status" role="status" aria-live="polite" hidden></p>
+          <button class="button button-primary prayer-submit" type="submit">Send request</button>
+        </form>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -321,6 +376,7 @@
         <a href="#gatherings">Gatherings</a>
         <a href="#events">Events</a>
         <a href="#visit">Visit</a>
+        <a href="#prayer">Prayer</a>
         <a href="https://www.youtube.com/@SwordoftheSpiritMinistry" target="_blank" rel="noopener">YouTube</a>
         <a href="https://www.instagram.com/sosministry_24/" target="_blank" rel="noopener">Instagram</a>
       </nav>
@@ -349,5 +405,6 @@
   </div>
   <script src="./slideshow.js?v=1"></script>
   <script src="./music.js?v=2"></script>
+  <script src="./prayer.js?v=1"></script>
 </body>
 </html>

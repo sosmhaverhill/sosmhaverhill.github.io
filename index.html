@@ -8,7 +8,7 @@
   <meta name="robots" content="noindex, nofollow">
   <title>Sword of the Spirit Ministry | Haverhill, MA</title>
   <link rel="icon" type="image/png" href="./assets/emblem.png">
-  <link rel="stylesheet" href="./styles.css?v=7">
+  <link rel="stylesheet" href="./styles.css?v=8">
   <script type="module" src="./main.js?v=7"></script>
 </head>
 <body id="top">
@@ -343,11 +343,12 @@
     </button>
     <div class="music-info">
       <span class="music-label">Now playing</span>
-      <span class="music-title">I Know A Name <em>Elevation Worship</em></span>
+      <span class="music-title" id="music-title">Sword of the Spirit <em>Sword of the Spirit Ministry</em></span>
     </div>
     <span class="music-eq" aria-hidden="true"><i></i><i></i><i></i></span>
-    <div id="music-player" class="music-player-hidden"></div>
+    <button class="music-next" id="music-next" type="button" aria-label="Next song"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5l9 7-9 7zM16 5h2v14h-2z"/></svg></button>
+    <audio id="music-audio" preload="auto"></audio>
   </div>
-  <script src="./music.js?v=1"></script>
+  <script src="./music.js?v=2"></script>
 </body>
 </html>

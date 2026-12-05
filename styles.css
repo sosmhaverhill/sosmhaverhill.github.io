@@ -462,3 +462,6 @@ body:has(dialog[open]) { overflow: hidden; }
 .music-player-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; opacity: 0; pointer-events: none; left: 0; bottom: 0; }
 body { padding-bottom: 76px; }
 @media (prefers-reduced-motion: reduce) { .music-bar.playing .music-eq i { animation: none; height: 10px; } }
+.music-next { flex: none; display: grid; place-items: center; width: 34px; height: 34px; border: 0; border-radius: 50%; background: transparent; color: #ffffff; cursor: pointer; }
+.music-next:hover { background: #1f1f1f; }
+.music-next svg { width: 18px; height: 18px; fill: currentColor; }

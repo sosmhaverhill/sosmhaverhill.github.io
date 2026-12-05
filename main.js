@@ -1,7 +1,7 @@
 import {
   addDays, asDate, calendarFile, categories, churchToday, dateKey, eventsOn, firstOfMonth,
   formatDate, formatTime, instagram, resolveEvent, specialEvents, upcomingWeekly,
-} from './events.js';
+} from './events.js?v=2';
 
 const find = selector => document.querySelector(selector);
 const filterPanel = find('#event-filters');
